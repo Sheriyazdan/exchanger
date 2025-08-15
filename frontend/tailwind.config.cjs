@@ -1,8 +1,15 @@
+/** @type {import('tailwindcss').Config} */
 module.exports = {
-  darkMode: "class",
-  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  content: ["./index.html", "./app/**/*.{js,ts,jsx,tsx}"],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        interBold: ["InterBold", "sans-serif"],
+        interMedium: ["InterMedium", "sans-serif"],
+        sfBold: ["SFProBold", "sans-serif"],
+        sfRegular: ["SFProRegular", "sans-serif"],
+      },
+    },
   },
   plugins: [],
 };
